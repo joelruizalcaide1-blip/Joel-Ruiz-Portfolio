@@ -1,0 +1,77 @@
+/* V23 — mobile-only refinements. Desktop/tablet styles remain untouched. */
+@media (max-width: 700px) {
+  /* --- YEAR CARDS ---
+     Keep exactly one descriptive text box in each card.
+     The first (2019) card is left as-is. For 2020 and 2022, use the
+     existing top text element to display the text that was previously in
+     the lower text element, then hide the redundant lower element. */
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1po0bn2,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-14jt9ok {
+    font-size: 0 !important;
+    white-space: normal !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1po0bn2::after {
+    content: "Since I was around 11 years old." !important;
+    display: block !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    color: rgb(153, 153, 153) !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  .home-page .framer-AiqMO .framer-n8er7k .framer-14jt9ok::after {
+    content: "Since the age of 13 years old" !important;
+    display: block !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 1.4 !important;
+    color: rgb(153, 153, 153) !important;
+    text-align: left !important;
+    white-space: normal !important;
+  }
+
+  /* Remove the old lower text boxes entirely so each card has one textbox. */
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1l5ppx3,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1k4fe21 {
+    display: none !important;
+  }
+
+  /* --- LIVESTREAMER ---
+     Move only the first button's text into the same centered position as the
+     other two labels. The button frame itself is not modified. */
+  .home-page .framer-AiqMO .framer-54ow72 .framer-lxgevy .framer-w2kph5 {
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+
+  .home-page .framer-AiqMO .framer-54ow72 .framer-lxgevy .framer-w2kph5 p {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+
+  /* --- GAP BEFORE APPS ---
+     Bring the Apps artwork/text group up so the large blank region after
+     Other Experiences is removed. The image keeps the V22 proportional
+     scaling from v22-mobile-overrides.css. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 5974px !important;
+  }
+}

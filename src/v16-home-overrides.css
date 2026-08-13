@@ -1,0 +1,32 @@
+/* V16 — positioning and page-end refinements based on approved V15. */
+
+@media (min-width: 1200px) {
+  /* Experience — move only the thinner text 30px right from V15. */
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5 {
+    transform: translateX(0px) !important;
+  }
+
+  /* Move the final Apps section down by 50px, without changing its layout. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 4101px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-166ulg7 {
+    top: -52px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-19lx4uh {
+    top: -154px !important;
+  }
+
+  /* Keep the footer after the moved Apps section, also 50px lower. */
+  .home-page .page-root {
+    min-height: calc(4101px + (100vw / 1.5384615384615385) + 1px) !important;
+  }
+
+  /* DJ and Video: remove the large artificial bottom reserve so the footer
+     follows the actual page content much sooner. No internal components are moved. */
+  .inter-page:not(.home-page):not(.phrygian-page) .page-root {
+    padding-bottom: 0 !important;
+  }
+}

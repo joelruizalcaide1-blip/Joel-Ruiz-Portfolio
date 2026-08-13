@@ -1,0 +1,9 @@
+V28 NOTES
+Mobile-only PHRYGIAN refinements:
+- Removed the tall side Andalusian tile image stacks from the phone hero.
+- Constrained hero text to the phone viewport and centered it.
+- Converted the Listen cards/audio players into a single vertical stack.
+- Constrained audio players and card copy to fit narrow phone widths.
+- Centered card labels/supporting text and enabled safe wrapping.
+- Increased the mobile cards-section document height so the final card is not clipped.
+Desktop/tablet styles are unchanged.

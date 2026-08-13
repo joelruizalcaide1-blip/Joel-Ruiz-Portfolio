@@ -1,0 +1,7 @@
+V12 precision changes:
+- Navigation rectangle: black 20% opacity with existing backdrop blur.
+- Navigation bubble text: Inter Medium (500), including active state.
+- Experience: large text +6cm, smaller text +2cm; label/pencil ~1cm from viewport edge.
+- Other Experiences: entire section +4cm; video-link group kept current size and aligned left.
+- Apps background image: -5cm; foreground text: -10cm; extra document flow reserved so image is fully revealed before footer.
+- PHRYGIAN, DJ and Video page bodies are not modified.

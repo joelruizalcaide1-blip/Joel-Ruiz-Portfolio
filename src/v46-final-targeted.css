@@ -1,0 +1,11 @@
+/* V46 — two final targeted mobile corrections only. */
+@media (max-width: 700px) {
+  /* DJ — no positional override on the dropdown. The existing Framer
+     Floating alignment centers it against the Hire Me button. */
+
+  /* HOME — move ONLY the bold Apps-name list down by 10px.
+     The thinner descriptive text and Apps artwork are untouched. */
+  .home-page .framer-AiqMO.framer-v-10bbm8 .framer-166ulg7 {
+    top: -44px !important;
+  }
+}

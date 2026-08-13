@@ -1,0 +1,58 @@
+/* V22 — mobile-only refinements. Desktop/tablet styles are untouched. */
+@media (max-width: 700px) {
+  /* The three hobby cards are intentionally omitted on mobile. */
+  .home-page .framer-AiqMO .framer-1yzsez6 {
+    display: none !important;
+  }
+
+  /* Update only the mobile copy of the 2020 and 2022 cards. */
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1l5ppx3,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1k4fe21 {
+    font-size: 0 !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1l5ppx3::after {
+    content: "Since I was around 11 years old." !important;
+    display: block !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    color: rgb(153, 153, 153) !important;
+    white-space: normal !important;
+  }
+
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1k4fe21::after {
+    content: "Since the age of 13 years old" !important;
+    display: block !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.4 !important;
+    color: rgb(153, 153, 153) !important;
+    white-space: normal !important;
+  }
+
+  /* Apps artwork: make the image twice as tall by scaling it proportionally.
+     Width is doubled as well, preserving its native aspect ratio; the excess
+     is intentionally allowed to crop outside the narrow phone viewport. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    width: 230% !important;
+    height: auto !important;
+    max-width: none !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+
+  /* Center the text inside the first Livestreamer button only. The button
+     itself is not changed. */
+  .home-page .framer-AiqMO .framer-54ow72 .framer-lxgevy .framer-w2kph5,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-lxgevy .framer-w2kph5 p {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+}

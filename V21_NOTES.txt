@@ -1,0 +1,7 @@
+V21 — mobile-only refinements
+
+- DJ and Video hobby-card images now fill the same mobile card frame treatment as Music Production, with zoom/crop instead of a narrow-height image.
+- Restored the Video card's mobile label visually as "Video" plus "Learn More >" above the image.
+- Kept 2019 at 190px and made 2020 and 2022 exactly 5px taller (195px) for centered content.
+- Enlarged the Apps artwork to span behind the text while preserving its end-of-page position.
+- Desktop/tablet styling was not modified.

@@ -1,0 +1,70 @@
+{
+  "name": "Component",
+  "version": "1.0.0",
+  "description": "Exported Framer components: Ir15khkfn, Pnzty7aj, Tag, Textreveal, Tag2, Textreveal2, Tag3, Youtube, Youtube2, Youtube3, SmoothscrollProd",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    },
+    "./Ir15khkfn": {
+      "import": "./Ir15khkfn.js",
+      "types": "./Ir15khkfn.d.ts"
+    },
+    "./Pnzty7aj": {
+      "import": "./Pnzty7aj.js",
+      "types": "./Pnzty7aj.d.ts"
+    },
+    "./Tag": {
+      "import": "./Tag.js",
+      "types": "./Tag.d.ts"
+    },
+    "./Textreveal": {
+      "import": "./Textreveal.js",
+      "types": "./Textreveal.d.ts"
+    },
+    "./Tag2": {
+      "import": "./Tag2.js",
+      "types": "./Tag2.d.ts"
+    },
+    "./Textreveal2": {
+      "import": "./Textreveal2.js",
+      "types": "./Textreveal2.d.ts"
+    },
+    "./Tag3": {
+      "import": "./Tag3.js",
+      "types": "./Tag3.d.ts"
+    },
+    "./Youtube": {
+      "import": "./Youtube.js",
+      "types": "./Youtube.d.ts"
+    },
+    "./Youtube2": {
+      "import": "./Youtube2.js",
+      "types": "./Youtube2.d.ts"
+    },
+    "./Youtube3": {
+      "import": "./Youtube3.js",
+      "types": "./Youtube3.d.ts"
+    },
+    "./SmoothscrollProd": {
+      "import": "./SmoothscrollProd.js",
+      "types": "./SmoothscrollProd.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "keywords": [
+    "framer",
+    "react",
+    "components",
+    "exported"
+  ],
+  "license": "MIT"
+}

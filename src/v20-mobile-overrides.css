@@ -1,0 +1,69 @@
+/* V20 — mobile-only refinements for the 440px layout.
+   Desktop/tablet styles are intentionally untouched. */
+@media (max-width: 700px) {
+  /* Keep the three Experience cards evenly spaced and visually identical. */
+  .home-page .framer-AiqMO .framer-1rtr5g6 {
+    gap: 24px !important;
+    align-items: center !important;
+    overflow: visible !important;
+  }
+
+  .home-page .framer-AiqMO .framer-13d098t,
+  .home-page .framer-AiqMO .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-n8er7k {
+    flex: none !important;
+    width: 305px !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    margin: 0 !important;
+    padding: 24px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Make the three main portfolio-card images fill their card frames.
+     The images are deliberately zoomed/cropped rather than stretched. */
+  .home-page .framer-AiqMO .framer-16bpxzp,
+  .home-page .framer-AiqMO .framer-1rrcrxv,
+  .home-page .framer-AiqMO .framer-rq14wo {
+    position: absolute !important;
+    left: -12% !important;
+    right: -12% !important;
+    top: -12% !important;
+    bottom: -12% !important;
+    width: 124% !important;
+    height: 124% !important;
+    min-width: 124% !important;
+    max-width: none !important;
+    min-height: 124% !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    overflow: hidden !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  .home-page .framer-AiqMO .framer-16bpxzp img,
+  .home-page .framer-AiqMO .framer-1rrcrxv img,
+  .home-page .framer-AiqMO .framer-rq14wo img,
+  .home-page .framer-AiqMO .framer-16bpxzp a,
+  .home-page .framer-AiqMO .framer-1rrcrxv a,
+  .home-page .framer-AiqMO .framer-rq14wo a {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  /* The Apps artwork is positioned near the end of the mobile document.
+     Move the complete artwork/text block down into the remaining space. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 6500px !important;
+  }
+
+  .home-page .page-root {
+    padding-bottom: 1050px !important;
+  }
+}

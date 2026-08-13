@@ -1,0 +1,7 @@
+V9 Home-only refinements:
+- Experience text/copy moved further left.
+- Other Experiences centered.
+- Three Other Experiences YouTube buttons scaled to 75%.
+- Apps background moved up ~5 cm / 189px.
+- Apps text boxes moved up ~10 cm / 378px.
+- PHRYGIAN, DJ and Video page bodies are otherwise untouched.

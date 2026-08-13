@@ -1,0 +1,8 @@
+V18 — mobile-only refinements for 440x956.
+
+- Experience card images are cropped to their card frames instead of being stretched/misaligned.
+- Section tags and their large copy are stacked vertically so the copy starts below the tag.
+- Hidden the three decorative images in Other Experiences on mobile only.
+- Reflowed Other Experiences text and YouTube links into a clean single-column phone layout.
+- Reserved mobile document space so the Apps section remains the final visual before the footer.
+- Desktop styles/layouts were not changed.

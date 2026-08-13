@@ -1,0 +1,53 @@
+/* V45 — mobile-only correction for the 2020 and 2022 year-card text order.
+   Keep the cards themselves exactly where they are; only change the internal
+   vertical relationship so "That means since:" follows the "Since..." text. */
+@media (max-width: 700px) {
+  /* 2020 card: keep the existing top stack intact, then place the existing
+     bottom stack immediately underneath it. */
+  .home-page .framer-AiqMO .framer-1spijoi {
+    justify-content: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1spijoi .framer-6x09dm .framer-1po0bn2 {
+    font-size: revert !important;
+    text-align: left !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1spijoi .framer-kjrgcb {
+    width: 100% !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1spijoi .framer-kjrgcb .framer-1po0bn2,
+  .home-page .framer-AiqMO .framer-1spijoi .framer-kjrgcb .framer-m6joi0 {
+    display: block !important;
+    font-size: revert !important;
+    text-align: center !important;
+  }
+
+  /* 2022 card: same correction, without touching the 2019 card. */
+  .home-page .framer-AiqMO .framer-n8er7k {
+    justify-content: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1cx6z7o .framer-14jt9ok {
+    font-size: revert !important;
+    text-align: left !important;
+  }
+
+  .home-page .framer-AiqMO .framer-n8er7k .framer-e2t2vu {
+    width: 100% !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-n8er7k .framer-e2t2vu .framer-14jt9ok,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-e2t2vu .framer-1tes9gl {
+    display: block !important;
+    font-size: revert !important;
+    text-align: center !important;
+  }
+}

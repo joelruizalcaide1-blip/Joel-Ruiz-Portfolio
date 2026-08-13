@@ -1,0 +1,102 @@
+/* V21 — mobile-only refinements for the 440px layout.
+   Desktop/tablet styles are intentionally untouched. */
+@media (max-width: 700px) {
+  /* --- HOBBY CARDS: DJ + VIDEO ---
+     Match the working Music Production image treatment: fill the complete
+     card frame and crop/zoom the source instead of letting the source's
+     original aspect ratio make the image look too short. */
+  .home-page .framer-AiqMO .framer-xbkd8q,
+  .home-page .framer-AiqMO .framer-1lbwsqz {
+    overflow: hidden !important;
+  }
+
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-1rrcrxv,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-rq14wo {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    transform: translate(-50%, -50%) scale(1.28) !important;
+    transform-origin: center center !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    z-index: 0 !important;
+  }
+
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-1rrcrxv img,
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-1rrcrxv a,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-rq14wo img,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-rq14wo a {
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  /* Keep the card labels above the enlarged images. */
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-lukjas,
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-1102ysa,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-15i4xi8,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-92b5mf {
+    position: relative !important;
+    z-index: 3 !important;
+  }
+
+  /* The mobile card should read simply "Video". Hide the generated
+     "Video Making" glyphs and replace them visually without touching desktop. */
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-92b5mf {
+    font-size: 0 !important;
+  }
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-92b5mf::after {
+    content: "Video" !important;
+    display: block !important;
+    font-family: "Inter Variable", "Inter", sans-serif !important;
+    font-size: 40px !important;
+    font-weight: 600 !important;
+    line-height: 1em !important;
+    letter-spacing: -0.02em !important;
+    color: #fff !important;
+  }
+
+  /* --- YEAR CARDS ---
+     2019 stays at its current height; 2020 and 2022 gain exactly 5px. */
+  .home-page .framer-AiqMO .framer-13d098t {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+  }
+  .home-page .framer-AiqMO .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-n8er7k {
+    height: 195px !important;
+    min-height: 195px !important;
+    max-height: 195px !important;
+  }
+
+  /* --- APPS ---
+     Keep the Apps section where V20 placed it, but make the artwork large
+     enough to span behind the text instead of appearing as a thin strip. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 6500px !important;
+    left: 50% !important;
+    width: 115% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    transform: translateX(-50%) !important;
+    z-index: 1 !important;
+  }
+
+  .home-page .framer-AiqMO .framer-166ulg7,
+  .home-page .framer-AiqMO .framer-19lx4uh {
+    z-index: 2 !important;
+  }
+}

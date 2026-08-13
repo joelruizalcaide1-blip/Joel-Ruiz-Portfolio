@@ -1,0 +1,7 @@
+V16 changes based on approved V15
+
+- Experience thinner text moved 30px right (V15 -30px -> V16 0px).
+- Home Apps section moved down 50px.
+- Home footer/document reserve moved down 50px with the Apps section.
+- DJ and Video pages: removed the large 850px artificial bottom padding so the footer appears much sooner.
+- No DJ/Video internal component positions were changed.

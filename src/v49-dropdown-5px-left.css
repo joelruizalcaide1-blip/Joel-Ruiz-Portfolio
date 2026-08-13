@@ -1,0 +1,10 @@
+/* V49 — ONLY requested mobile adjustment: move the DJ Hire Me dropdown 5px left. */
+@media (max-width: 700px) {
+  /* The Hire Me button itself is untouched. */
+  body:has(.dj-page) #template-overlay > div,
+  body:has(.dj-page) #overlay > div {
+    left: calc(50% - 5px) !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+}

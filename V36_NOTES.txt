@@ -1,0 +1,4 @@
+V36 — targeted mobile-only corrections:
+- PHRYGIAN BeatStars moved 15px left from V35.
+- PHRYGIAN Listen-card group moved 200px left from V35 (net transform +200px).
+- DJ Hire Me visual button moved 5px right without moving its dropdown anchor.

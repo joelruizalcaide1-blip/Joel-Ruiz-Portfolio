@@ -1,0 +1,7 @@
+V19 — mobile-only refinements
+
+- Enlarged DJing and Video Making card artwork inside the existing card frames.
+- Reworked the 2019, 2020 and 2022 Experience cards into proper stacked mobile cards.
+- Gave Livestreamer enough vertical space for all three YouTube buttons.
+- Increased mobile document flow after the Apps artwork so Apps remains the final visual before the footer.
+- Desktop/tablet styling was not modified.

@@ -1,0 +1,209 @@
+/* V29 — PHRYGIAN mobile layout. Desktop/tablet are intentionally untouched. */
+@media (max-width: 700px) {
+  .phrygian-page {
+    overflow-x: hidden !important;
+  }
+
+  /* Remove the two tall Andalusian tile stacks from the mobile hero. */
+  .phrygian-page .framer-82n5ms,
+  .phrygian-page .framer-1bn3x53 {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* Keep the hero artwork inside the phone width. */
+  .phrygian-page .framer-1aekg1w {
+    width: 100% !important;
+    max-width: 100vw !important;
+    min-height: 760px !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    box-sizing: border-box !important;
+  }
+
+  .phrygian-page .framer-1qyyoge {
+    left: 50% !important;
+    right: auto !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    transform: translateX(-50%) !important;
+  }
+
+  /* Center the mobile hero copy and make it wrap instead of overflowing. */
+  .phrygian-page .framer-lplct,
+  .phrygian-page .framer-1vlptaz,
+  .phrygian-page .framer-1vg89db {
+    left: 50% !important;
+    right: auto !important;
+    width: calc(100vw - 32px) !important;
+    max-width: 358px !important;
+    white-space: normal !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  .phrygian-page .framer-1vlptaz {
+    top: 156px !important;
+  }
+
+  .phrygian-page .framer-1vg89db {
+    top: 241px !important;
+  }
+
+  /* The generated Framer layout uses a huge padded absolute Listen row.
+     Replace it with a real single-column flow on phones. */
+  .phrygian-page .framer-1sak8w {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 1580px !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  .phrygian-page .framer-yicqq4 {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 0 16px 48px !important;
+    margin: 340px 0 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 24px !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+
+  /* All three cards become normal-flow blocks, one after another. */
+  .phrygian-page .framer-1l9dldy,
+  .phrygian-page .framer-2gwi8h,
+  .phrygian-page .framer-1elovd9 {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    inset: auto !important;
+    flex: 0 0 auto !important;
+    width: min(353px, calc(100vw - 32px)) !important;
+    max-width: calc(100vw - 32px) !important;
+    height: 398px !important;
+    margin: 0 auto !important;
+    transform: none !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Keep every audio player inside its card. */
+  .phrygian-page .framer-knb22l-container,
+  .phrygian-page .framer-1cbhm20-container,
+  .phrygian-page .framer-1mv40vl-container {
+    position: absolute !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: 19px !important;
+    top: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 319px !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Center every card label/copy/button text and allow wrapping. */
+  .phrygian-page .framer-89ath8,
+  .phrygian-page .framer-1ko9mv2,
+  .phrygian-page .framer-kg4vp0,
+  .phrygian-page .framer-1g9qvbv,
+  .phrygian-page .framer-1u0adwt,
+  .phrygian-page .framer-152ewss,
+  .phrygian-page .framer-12ewnxu,
+  .phrygian-page .framer-1tfc5vp,
+  .phrygian-page .framer-165qac6 {
+    left: 50% !important;
+    right: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 319px !important;
+    white-space: normal !important;
+    text-align: center !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Restore the natural vertical positions of the text inside each card. */
+  .phrygian-page .framer-89ath8,
+  .phrygian-page .framer-1ko9mv2,
+  .phrygian-page .framer-kg4vp0 {
+    top: 44px !important;
+    bottom: auto !important;
+  }
+
+  .phrygian-page .framer-1g9qvbv,
+  .phrygian-page .framer-1u0adwt,
+  .phrygian-page .framer-12ewnxu {
+    top: 50% !important;
+    bottom: auto !important;
+  }
+
+  .phrygian-page .framer-152ewss,
+  .phrygian-page .framer-1tfc5vp,
+  .phrygian-page .framer-165qac6 {
+    top: auto !important;
+    bottom: 168px !important;
+  }
+}
+
+/* V41 — PHRYGIAN listening-card text alignment: mobile only. */
+@media (max-width: 700px) {
+  /* Center each audio-file title within its card. */
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-89ath8,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1ko9mv2,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-kg4vp0 {
+    left: 50% !important;
+    right: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 319px !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Keep each genre centered, with Type Beat directly underneath it. */
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1g9qvbv,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1u0adwt,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-12ewnxu {
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+    bottom: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 319px !important;
+    text-align: center !important;
+    transform: translate(-50%, -50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-152ewss,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1tfc5vp,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-165qac6 {
+    left: 50% !important;
+    right: auto !important;
+    top: calc(50% + 32px) !important;
+    bottom: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 319px !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+}

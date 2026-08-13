@@ -1,0 +1,7 @@
+V30 — mobile-only page reference alignment
+
+- Home page was not modified.
+- PHRYGIAN, DJ and Video mobile layouts are matched to the Phone variants embedded in the supplied Framer exports, using the live Framer site as reference.
+- Desktop/tablet layouts are untouched.
+- Replaced prior mobile page-positioning overrides that were diverging from the Framer Phone layouts.
+- Kept the Vite + Lenis setup unchanged.

@@ -1,0 +1,7 @@
+V20 — mobile-only refinements
+
+- 2019, 2020 and 2022 Experience cards now share identical 305x190px dimensions with a constant 24px gap.
+- Music Production, DJing and Video Making card artwork is zoomed/cropped to fill each card frame without distortion.
+- Apps section artwork/text block moved down to 6500px in the 440px mobile layout so it sits at the end of the page.
+- Increased mobile document reserve after Apps so the footer remains after the Apps section.
+- Desktop/tablet styling was not modified.

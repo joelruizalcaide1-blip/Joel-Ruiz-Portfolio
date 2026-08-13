@@ -1,0 +1,10 @@
+V14 — rebuilt from the supplied Home Main Content export (not the older V14 home).
+
+Home page changes:
+- Cropped/clipped horizontal overflow so the home canvas fits the viewport without the unused right-side area.
+- Experience: thinner secondary text moved 100px left; heavier text unchanged.
+- Experience cards: removed the old V13 whole-card offset; card contents use the supplied Home Main Content positioning.
+- Other Experience: Alicante Orchestra, Christmas 1, and Christmas 2 YouTube links scaled to 75% from their original size, with their left position preserved.
+- Final Apps section: generated app layers moved upward by 240px, with horizontal positions unchanged.
+
+Phrygian, DJ, and Video page bodies are carried over from the supplied NewComponents packages without positioning changes.

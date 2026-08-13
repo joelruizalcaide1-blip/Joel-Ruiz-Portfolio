@@ -1,0 +1,120 @@
+/* V19 — mobile-only refinements for the 440px layout.
+   Desktop/tablet styles are intentionally untouched. */
+@media (max-width: 700px) {
+  /* DJ + Video cards: enlarge the artwork inside the existing card frame.
+     The frame itself stays exactly where V18 placed it. */
+  .home-page .framer-AiqMO .framer-xbkd8q .framer-1rrcrxv,
+  .home-page .framer-AiqMO .framer-1lbwsqz .framer-rq14wo {
+    inset: -9% !important;
+    width: 118% !important;
+    height: 118% !important;
+    min-width: 118% !important;
+    min-height: 118% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+
+  /* Experience: make the 2019 / 2020 / 2022 cards proper mobile cards,
+     stacked one after another without changing their desktop geometry. */
+  .home-page .framer-AiqMO .framer-13d098t,
+  .home-page .framer-AiqMO .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-n8er7k {
+    flex: none !important;
+    width: 305px !important;
+    max-width: 305px !important;
+    min-height: 190px !important;
+    height: 190px !important;
+    overflow: hidden !important;
+    border-radius: 24px !important;
+    margin: 0 auto !important;
+  }
+
+  .home-page .framer-AiqMO .framer-13d098t,
+  .home-page .framer-AiqMO .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-n8er7k,
+  .home-page .framer-AiqMO .framer-fucyk1,
+  .home-page .framer-AiqMO .framer-6x09dm,
+  .home-page .framer-AiqMO .framer-1cx6z7o,
+  .home-page .framer-AiqMO .framer-e2t2vu {
+    position: relative !important;
+  }
+
+  .home-page .framer-AiqMO .framer-13d098t .framer-fucyk1,
+  .home-page .framer-AiqMO .framer-1spijoi .framer-6x09dm,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1cx6z7o,
+  .home-page .framer-AiqMO .framer-13d098t .framer-e2t2vu,
+  .home-page .framer-AiqMO .framer-1spijoi .framer-e2t2vu,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-e2t2vu {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+  }
+
+  /* Keep the year + supporting text inside each card and prevent generated
+     absolute positioning from pushing it outside the rounded frame. */
+  .home-page .framer-AiqMO .framer-14tbxus,
+  .home-page .framer-AiqMO .framer-m6joi0,
+  .home-page .framer-AiqMO .framer-1tes9gl,
+  .home-page .framer-AiqMO .framer-1lswyxb,
+  .home-page .framer-AiqMO .framer-1po0bn2,
+  .home-page .framer-AiqMO .framer-14jt9ok {
+    position: relative !important;
+    inset: auto !important;
+    width: auto !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+  }
+
+  /* Livestreamer: give the three YouTube buttons enough vertical room to
+     display completely on the phone. */
+  .home-page .framer-AiqMO .framer-54ow72 .framer-b14m59 {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 210px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    margin-top: 24px !important;
+    overflow: visible !important;
+    position: relative !important;
+  }
+
+  .home-page .framer-AiqMO .framer-54ow72 .framer-lxgevy,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-15pwt8l,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-1dd237k {
+    position: relative !important;
+    inset: auto !important;
+    flex: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: 58px !important;
+    min-height: 58px !important;
+    margin: 0 !important;
+  }
+
+  .home-page .framer-AiqMO .framer-54ow72 .framer-w2kph5,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-pf0dmh,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-26uf5w {
+    position: relative !important;
+    inset: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  /* Ensure the Apps artwork remains the final home-page visual before the
+     footer. Extra document room is mobile-only and does not move the artwork. */
+  .home-page .page-root {
+    padding-bottom: 760px !important;
+  }
+}

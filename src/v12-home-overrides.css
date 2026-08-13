@@ -1,0 +1,89 @@
+
+/* V12 — precision corrections based on the supplied alignment reference */
+
+/* ---------------- Navigation ---------------- */
+.site-navigation::before {
+  background: rgba(0, 0, 0, 0.20) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.15) !important;
+  backdrop-filter: blur(18px) saturate(1.15) !important;
+}
+
+.site-nav-link,
+.site-nav-link.active,
+.site-nav-link:hover,
+.site-nav-link.active:hover {
+  font-weight: 500 !important; /* Inter Medium */
+}
+
+/* ---------------- Home: Experience ---------------- */
+@media (min-width: 1200px) {
+  /* Remove the previous whole-wrapper offset from V11. */
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-1h45pfd {
+    left: auto !important;
+  }
+
+  /* The large/thick Experience paragraph: +6 cm (~227px). */
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-o7981v-container {
+    transform: translateX(227px) !important;
+  }
+
+  /* The smaller paragraph underneath: +2 cm (~76px). */
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5 {
+    transform: translateX(76px) !important;
+  }
+
+  /* "Experiences" label + pencil: ~1 cm from viewport left edge. */
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-10n6mva-container {
+    transform: translateX(-202px) !important;
+  }
+
+  /* ---------------- Home: Other Experiences ---------------- */
+  /* Move every element in the section together, rather than only its text. */
+  .inter-page .framer-AiqMO .framer-54ow72 .framer-1s1z29l {
+    transform: translateX(151px) !important;
+  }
+
+  /* Keep the three video-link buttons at their current size and aligned
+     with the left edge of the text wrapper above them. */
+  .inter-page .framer-AiqMO .framer-54ow72 .framer-b14m59 {
+    transform: none !important;
+    align-self: flex-start !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  /* ---------------- Home: Apps section ---------------- */
+  /* Move the blurry app-image layer upward by ~5 cm (~189px). */
+  .inter-page .framer-AiqMO .framer-14mrtv {
+    top: 4102px !important;
+  }
+
+  /* Move the two foreground text boxes upward by ~10 cm (~378px). */
+  .inter-page .framer-AiqMO .framer-166ulg7 {
+    top: -240px !important;
+  }
+
+  .inter-page .framer-AiqMO .framer-19lx4uh {
+    top: -342px !important;
+  }
+
+  /* Reserve enough document flow for the complete image before the footer. */
+  .inter-page:not(.phrygian-page) .page-root {
+    padding-bottom: 1050px !important;
+  }
+}
+
+/* On smaller screens, undo the desktop-only horizontal corrections. */
+@media (max-width: 1199px) {
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-1h45pfd,
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-o7981v-container,
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5,
+  .inter-page .framer-AiqMO .framer-1nasno9 .framer-10n6mva-container {
+    transform: none !important;
+    left: auto !important;
+  }
+
+  .inter-page .framer-AiqMO .framer-54ow72 .framer-1s1z29l {
+    transform: none !important;
+  }
+}

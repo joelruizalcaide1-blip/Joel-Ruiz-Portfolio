@@ -1,0 +1,9 @@
+V10 fixes the previous no-op Home adjustments by targeting the actual
+Framer-generated HomeMain class names.
+
+- Experience text wrapper: .framer-1nasno9 .framer-1h45pfd -> left -150px on desktop.
+- Other Experiences: actual .framer-54ow72 .framer-1n6lg7c centered.
+- Alicante Orchestra / Christmas 1 / Christmas 2 group: actual .framer-b14m59 scaled to 75%.
+- Apps background image: actual .framer-14mrtv moved from top 4291px to 4102px.
+- Apps foreground text boxes: .framer-166ulg7 and .framer-19lx4uh moved upward ~378px.
+- No selectors target the PHRYGIAN, DJ, or Video page component classes.

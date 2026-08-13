@@ -1,0 +1,6 @@
+V15 refinements based on the supplied V14.
+
+- Home Experience thinner text moved 70px right from V14 (-100px -> -30px).
+- Home page document height explicitly reserves the full Apps artwork area so the footer follows the Apps section.
+- Top navigation glass rectangle changed to black at 20% opacity while preserving the blur effect.
+- Phrygian, DJ, and Video page positioning remains unchanged.

@@ -1,0 +1,6 @@
+V24 — mobile-only refinements
+
+- 2020 and 2022 descriptive text now uses the same 16px mobile typography as the 2019 card, including matching weight, letter spacing, and line height.
+- 2020 and 2022 cards reduced from 195px to 190px so all three year cards have identical height.
+- Apps section moved significantly upward on mobile (top: 5250px) to remove more empty space before it.
+- Desktop/tablet styles were not changed.

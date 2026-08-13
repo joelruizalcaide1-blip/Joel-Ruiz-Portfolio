@@ -1,0 +1,6 @@
+V29 — PHRYGIAN mobile correction
+- Removed the two side Andalusian tile stacks from the mobile hero.
+- Rebuilt the Listen/cards area as a true single-column mobile flow.
+- Kept all three audio players inside their cards and inside the viewport.
+- Centered and wrapped hero/card text to prevent clipping and horizontal overflow.
+- Desktop/tablet rules are unchanged.

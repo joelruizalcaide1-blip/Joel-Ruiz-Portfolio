@@ -1,0 +1,6 @@
+V13 exact requested positions:
+- Experience big text: 1 cm left (-38px).
+- Experience small text: 2 cm left (-76px).
+- Experience cards (2019, 2020, 2022): whole cards moved 1 cm left (-38px).
+- Other Experiences: whole section moved 7 cm right (+265px); previous +4cm child offset reset.
+- Navigation: black 20% glass bar, nav bubble text Medium (500).

@@ -1,0 +1,47 @@
+
+/* V13 — exact positions from user's final measurements */
+@media (min-width: 1200px) {
+  /* EXPERIENCE text */
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-o7981v-container {
+    transform: translateX(-38px) !important; /* 1cm left */
+  }
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5 {
+    transform: translateX(-76px) !important; /* 2cm left */
+  }
+
+  /* EXPERIENCE cards: move the entire cards, including images/content, 1cm left */
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-13d098t,
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-1spijoi,
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-1cx6z7o {
+    transform: translateX(-38px) !important;
+  }
+
+  /* OTHER EXPERIENCES: move the complete section 7cm right.
+     Reset the previous +4cm child offset first so it doesn't compound. */
+  .site-page .framer-AiqMO .framer-54ow72 {
+    transform: translateX(265px) !important; /* 7cm */
+  }
+  .site-page .framer-AiqMO .framer-54ow72 .framer-1s1z29l {
+    transform: none !important;
+  }
+}
+
+/* Navigation: black 20% glass bar; nav bubble text Medium */
+.site-navigation,
+.site-nav,
+.nav-bar,
+.navigation-bar {
+  background: rgba(0, 0, 0, 0.2) !important;
+  backdrop-filter: blur(18px) saturate(120%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(120%) !important;
+}
+.site-nav-link,
+.site-nav-link.active,
+.site-nav-link:hover,
+.site-nav-link.active:hover,
+.nav-button,
+.navButton,
+.nav-bubble,
+.navBubble {
+  font-weight: 500 !important;
+}

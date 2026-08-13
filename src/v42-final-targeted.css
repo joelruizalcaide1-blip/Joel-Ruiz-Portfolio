@@ -1,0 +1,82 @@
+/* V42 — final targeted fixes requested by user.
+   PHRYGIAN/DJ changes are mobile-only. Home Apps artwork is mobile-only.
+   No desktop/tablet rules are changed. */
+
+@media (max-width: 700px) {
+  /* PHRYGIAN — keep the audio-file title centered within each card. */
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-89ath8,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1ko9mv2,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-kg4vp0 {
+    left: 50% !important;
+    right: auto !important;
+    width: calc(100% - 32px) !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* PHRYGIAN — genre and Type Beat share the same center axis.
+     Type Beat sits immediately below the enlarged genre line. */
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1g9qvbv,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1u0adwt,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-12ewnxu {
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+    width: calc(100% - 32px) !important;
+    text-align: center !important;
+    transform: translate(-50%, -50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-152ewss,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1tfc5vp,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-165qac6 {
+    left: 50% !important;
+    right: auto !important;
+    top: calc(50% + 47px) !important;
+    bottom: auto !important;
+    width: calc(100% - 32px) !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+    box-sizing: border-box !important;
+  }
+
+  /* DJ — center ONLY the floating Hire Me dropdown in the phone viewport.
+     The Hire Me button/anchor is intentionally untouched. */
+  .dj-page .framer-AIrcM.framer-v-1qyhh5y .framer-1w9akoh {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    transform: none !important;
+  }
+
+  /* HOME — bring only the Apps artwork up to the end of the
+     Other Experiences content, removing the remaining blank gap. */
+  .home-page .framer-AiqMO.framer-v-10bbm8 .framer-14mrtv {
+    top: 5150px !important;
+  }
+}
+
+/* V43 — PHRYGIAN listening-card text centering only.
+   Mobile-only. No card/group position, size, typography, color, or vertical layout changes. */
+@media (max-width: 700px) {
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-89ath8,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1ko9mv2,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-kg4vp0 {
+    left: 50% !important;
+    right: auto !important;
+    width: max-content !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-152ewss,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-1tfc5vp,
+  .phrygian-page .framer-LNjBr.framer-v-152youf .framer-165qac6 {
+    left: 50% !important;
+    right: auto !important;
+    width: max-content !important;
+    text-align: center !important;
+    transform: translateX(-50%) !important;
+  }
+}

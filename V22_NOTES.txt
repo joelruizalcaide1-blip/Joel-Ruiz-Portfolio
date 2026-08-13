@@ -1,0 +1,6 @@
+V22 — mobile-only updates
+- Removed the three hobby cards from the mobile home page.
+- Updated 2020 and 2022 card copy only on mobile.
+- Doubled Apps background artwork height proportionally (allowing horizontal crop).
+- Centered the text inside the first Livestreamer YouTube button without changing the button.
+- Desktop/tablet styling remains untouched.

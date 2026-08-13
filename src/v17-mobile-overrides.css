@@ -1,0 +1,318 @@
+/* V17 — mobile-only layout corrections for 440x956.
+   Desktop/tablet styles are intentionally untouched. */
+
+@media (max-width: 700px) {
+  html,
+  body,
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  .site-page,
+  .page-root,
+  .home-page,
+  .inter-page {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden !important;
+  }
+
+  /* Home hero: keep the image filling the complete hero through the
+     About section boundary, while cropping the excess horizontally. */
+  .home-page .framer-AiqMO .framer-ra6q8t {
+    width: 100% !important;
+    max-width: 100vw !important;
+    height: 800px !important;
+    overflow: hidden !important;
+  }
+
+  .home-page .framer-AiqMO .framer-edazw0 {
+    width: 100% !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 100% !important;
+    top: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .home-page .framer-AiqMO .framer-15ls9ay {
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+    width: 1420px !important;
+    height: 800px !important;
+    transform: translate(-50%, -50%) !important;
+    max-width: none !important;
+  }
+
+  /* Keep the hero text inside the phone viewport. */
+  .home-page .framer-AiqMO .framer-cdo515 {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    overflow: hidden !important;
+  }
+
+  .home-page .framer-AiqMO .framer-ix5bxx,
+  .home-page .framer-AiqMO .framer-u6464i,
+  .home-page .framer-AiqMO .framer-zsq0f7 {
+    max-width: 100% !important;
+  }
+
+  .home-page .framer-AiqMO .framer-u6464i {
+    left: 0 !important;
+    width: 100% !important;
+  }
+
+  /* Any three-card row becomes a vertical stack. The card dimensions are
+     kept fixed instead of shrinking to fit the phone width. */
+  .home-page .framer-AiqMO .framer-ykhugb {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    align-items: center !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1yzsez6,
+  .home-page .framer-AiqMO .framer-1rtr5g6 {
+    width: 305px !important;
+    max-width: 305px !important;
+    height: auto !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1q6rqz7,
+  .home-page .framer-AiqMO .framer-xbkd8q,
+  .home-page .framer-AiqMO .framer-1lbwsqz {
+    flex: none !important;
+    width: 305px !important;
+    min-width: 305px !important;
+    max-width: 305px !important;
+    height: 404px !important;
+  }
+
+  /* Prevent fixed/generated text boxes from pushing the page beyond the
+     phone width. Text is allowed to wrap naturally instead. */
+  .home-page .framer-AiqMO [class*="framer-"] {
+    max-width: 100%;
+  }
+
+  .home-page .framer-AiqMO .framer-1lswyxb,
+  .home-page .framer-AiqMO .framer-1po0bn2,
+  .home-page .framer-AiqMO .framer-14jt9ok,
+  .home-page .framer-AiqMO .framer-1g5y0f5,
+  .home-page .framer-AiqMO .framer-mwj5bl,
+  .home-page .framer-AiqMO .framer-6bg6xq,
+  .home-page .framer-AiqMO .framer-giwocd {
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  .home-page .framer-AiqMO .framer-1nasno9,
+  .home-page .framer-AiqMO .framer-54ow72,
+  .home-page .framer-AiqMO .framer-1sgx881 {
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow: hidden !important;
+  }
+
+  /* Keep the generated Apps area inside the viewport on phones. */
+  .home-page .framer-AiqMO .framer-b14m59,
+  .home-page .framer-AiqMO .framer-166ulg7,
+  .home-page .framer-AiqMO .framer-19lx4uh {
+    max-width: calc(100vw - 32px) !important;
+  }
+
+  /* Inter-page mobile cleanup: never allow generated fixed-width text or
+     media to create a horizontal page overflow. */
+  .inter-page:not(.home-page) .page-root {
+    width: 100% !important;
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+  }
+
+  .inter-page:not(.home-page) .page-root img,
+  .inter-page:not(.home-page) .page-root video,
+  .inter-page:not(.home-page) .page-root iframe {
+    max-width: 100% !important;
+  }
+}
+
+/* V18 — mobile-only card, section-flow, Other Experiences and Apps fixes.
+   Desktop/tablet layouts remain untouched. */
+@media (max-width: 700px) {
+  /* Experience cards: keep each image locked to the exact rounded card frame.
+     The generated images are intentionally oversized/ratio-mismatched on
+     phones, so crop them rather than stretching them. */
+  .home-page .framer-AiqMO .framer-1q6rqz7,
+  .home-page .framer-AiqMO .framer-xbkd8q,
+  .home-page .framer-AiqMO .framer-1lbwsqz {
+    position: relative !important;
+    overflow: hidden !important;
+    border-radius: 30px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-16bpxzp,
+  .home-page .framer-AiqMO .framer-1rrcrxv,
+  .home-page .framer-AiqMO .framer-rq14wo {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 30px !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    background-size: cover !important;
+    background-position: center center !important;
+  }
+
+  /* Section tag + large copy: stack them in normal mobile flow so the
+     paragraph starts underneath the tag instead of colliding with it. */
+  .home-page .framer-AiqMO .framer-11h3hsc,
+  .home-page .framer-AiqMO .framer-s0vjxy,
+  .home-page .framer-AiqMO .framer-1o3wow2,
+  .home-page .framer-AiqMO .framer-70bys4,
+  .home-page .framer-AiqMO .framer-13pnf5h {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 22px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    position: relative !important;
+    inset: auto !important;
+  }
+
+  .home-page .framer-AiqMO .framer-1ii3yen-container,
+  .home-page .framer-AiqMO .framer-10n6mva-container,
+  .home-page .framer-AiqMO .framer-v54pr6-container,
+  .home-page .framer-AiqMO .framer-1h45pfd,
+  .home-page .framer-AiqMO .framer-1n6lg7c,
+  .home-page .framer-AiqMO .framer-bxd3v7,
+  .home-page .framer-AiqMO .framer-5c6t6p {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    inset: auto !important;
+  }
+
+  .home-page .framer-AiqMO .framer-yek7y4,
+  .home-page .framer-AiqMO .framer-1h45pfd,
+  .home-page .framer-AiqMO .framer-1n6lg7c,
+  .home-page .framer-AiqMO .framer-bxd3v7,
+  .home-page .framer-AiqMO .framer-5c6t6p {
+    overflow: visible !important;
+  }
+
+  .home-page .framer-AiqMO .framer-u2ab8h-container,
+  .home-page .framer-AiqMO .framer-o7981v-container {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Other Experiences: remove the three decorative photos on mobile only. */
+  .home-page .framer-AiqMO .framer-fwmmzw,
+  .home-page .framer-AiqMO .framer-1s7xoo4,
+  .home-page .framer-AiqMO .framer-ulgpgu {
+    display: none !important;
+  }
+
+  /* Other Experiences content: use a clean single-column phone rail. */
+  .home-page .framer-AiqMO .framer-54ow72 .framer-1s1z29l {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 24px !important;
+    transform: none !important;
+    overflow: visible !important;
+  }
+
+  .home-page .framer-AiqMO .framer-54ow72 .framer-1n6lg7c,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-jxzxzv,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-136b286 {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: relative !important;
+    inset: auto !important;
+  }
+
+  .home-page .framer-AiqMO .framer-54ow72 .framer-1s4xq76,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-mwj5bl,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-1j8drpv,
+  .home-page .framer-AiqMO .framer-54ow72 .framer-giwocd {
+    width: 100% !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    position: relative !important;
+    inset: auto !important;
+  }
+
+  .home-page .framer-AiqMO .framer-b14m59 {
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    margin-top: 20px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-lxgevy,
+  .home-page .framer-AiqMO .framer-15pwt8l,
+  .home-page .framer-AiqMO .framer-1dd237k {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 58px !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    inset: auto !important;
+  }
+
+  /* Keep the Apps artwork as the final home-page visual before the footer.
+     Give the absolutely-positioned artwork enough document room to finish
+     before the footer begins, without changing its desktop position. */
+  .home-page .page-root {
+    padding-bottom: 620px !important;
+  }
+
+  .home-page .framer-AiqMO .framer-14mrtv {
+    max-width: calc(100vw - 32px) !important;
+    width: calc(100vw - 32px) !important;
+    height: auto !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .home-page .framer-AiqMO .framer-166ulg7,
+  .home-page .framer-AiqMO .framer-19lx4uh {
+    max-width: calc(100vw - 48px) !important;
+    width: calc(100vw - 48px) !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}

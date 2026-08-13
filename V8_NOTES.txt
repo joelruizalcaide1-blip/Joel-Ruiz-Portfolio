@@ -1,0 +1,6 @@
+V8 changes:
+- Other Experiences restored to prior horizontal position.
+- Experience text/copy shifted left to align with About Me on desktop.
+- Navigation glass bar changed to black at 20% opacity with blur retained.
+- Navigation bubble text forced to font-weight 400 (Regular).
+- DJ bottom spacing reduced conservatively so footer appears sooner.

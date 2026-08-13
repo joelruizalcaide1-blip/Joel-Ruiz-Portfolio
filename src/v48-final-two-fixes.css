@@ -1,0 +1,18 @@
+/* V48 — ONLY the two requested final mobile fixes. */
+@media (max-width: 700px) {
+  /* DJ: center ONLY the Hire Me dropdown itself in the mobile viewport.
+     The Hire Me button/anchor is not modified. The Framer floating layer
+     is portaled outside .dj-page, so scope it through the active DJ page. */
+  body:has(.dj-page) #template-overlay > div,
+  body:has(.dj-page) #overlay > div {
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+  }
+
+  /* HOME: move ONLY the bold Apps-name list down by 10px.
+     The thinner text, image, and all other Apps elements are untouched. */
+  .home-page .framer-AiqMO.framer-v-10bbm8 .framer-166ulg7 {
+    top: -44px !important;
+  }
+}

@@ -1,0 +1,7 @@
+V27 mobile-only corrections:
+- Moved the complete Apps section group up 80px.
+- Moved the Apps text components down 60px relative to that group.
+- Cropped the remaining empty tail at the bottom of the mobile home page.
+- Corrected mobile component positioning/centering on PHRYGIAN and DJ.
+- Restored the Video mobile grid from its off-screen -885px position.
+- Desktop/tablet styles remain untouched.

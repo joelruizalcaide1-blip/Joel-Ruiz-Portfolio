@@ -1,0 +1,27 @@
+/* V24 — mobile-only refinements. Desktop/tablet styles remain untouched. */
+@media (max-width: 700px) {
+  /* YEAR CARDS: match the 2020/2022 descriptive copy to the 2019 card's
+     mobile typography, while keeping the existing single-textbox layout. */
+  .home-page .framer-AiqMO .framer-1spijoi .framer-1po0bn2::after,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-14jt9ok::after {
+    font-family: "Inter", "Inter Placeholder", sans-serif !important;
+    font-size: 16px !important;
+    font-style: normal !important;
+    font-weight: 500 !important;
+    letter-spacing: -0.03em !important;
+    line-height: 1.4em !important;
+  }
+
+  /* Make the 2020 and 2022 cards exactly the same height as 2019. */
+  .home-page .framer-AiqMO .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-n8er7k {
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+  }
+
+  /* Bring the Apps section substantially closer to Other Experiences. */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 5250px !important;
+  }
+}

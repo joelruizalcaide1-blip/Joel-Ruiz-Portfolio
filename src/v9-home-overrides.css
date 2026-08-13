@@ -1,0 +1,42 @@
+
+/* V9 — Home-only refinements */
+@media (min-width: 768px) {
+  /* Experience: move the text/copy rail left to align with About Me. */
+  .home-page .experience-section .experience-text,
+  .home-page .experience-section .experience-copy,
+  .home-page [data-section="experience"] .experience-text,
+  .home-page [data-section="experience"] .experience-copy {
+    transform: translateX(-10vw) !important;
+  }
+
+  /* Other Experiences: center the whole section. */
+  .home-page .other-experiences-section,
+  .home-page [data-section="other-experiences"] {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    transform: none !important;
+  }
+
+  /* Other Experiences YouTube cards: 25% smaller. */
+  .home-page .other-experiences-section .youtube-card,
+  .home-page .other-experiences-section .video-card,
+  .home-page [data-section="other-experiences"] .youtube-card,
+  .home-page [data-section="other-experiences"] .video-card {
+    transform: scale(0.75) !important;
+    transform-origin: center center !important;
+  }
+
+  /* Apps background image: move upward ~5 cm (~189px). */
+  .home-page .apps-section .apps-background,
+  .home-page [data-section="apps"] .apps-background {
+    transform: translateY(-189px) !important;
+  }
+
+  /* Apps text boxes: move upward ~10 cm (~378px). */
+  .home-page .apps-section .apps-text,
+  .home-page .apps-section .apps-copy,
+  .home-page [data-section="apps"] .apps-text,
+  .home-page [data-section="apps"] .apps-copy {
+    transform: translateY(-378px) !important;
+  }
+}

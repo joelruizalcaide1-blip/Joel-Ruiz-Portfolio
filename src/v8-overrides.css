@@ -1,0 +1,34 @@
+
+/* V8 precision corrections */
+@media (min-width: 768px) {
+  /* Experience: align heading/text rail with About Me. */
+  .experience-section .experience-text,
+  .experience-section .experience-copy,
+  [data-section="experience"] .experience-text,
+  [data-section="experience"] .experience-copy {
+    transform: translateX(-13vw) !important;
+  }
+
+  /* Other Experiences: restore its original horizontal position. */
+  .other-experiences-section,
+  [data-section="other-experiences"] {
+    transform: none !important;
+  }
+}
+
+/* Navigation glass bar: black 20% with blur. */
+.site-nav,
+.nav-bar,
+.navigation-bar {
+  background: rgba(0, 0, 0, 0.2) !important;
+  backdrop-filter: blur(18px) saturate(120%) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(120%) !important;
+}
+
+/* Navigation bubbles: regular white text. */
+.nav-button,
+.navButton,
+.nav-bubble,
+.navBubble {
+  font-weight: 400 !important;
+}

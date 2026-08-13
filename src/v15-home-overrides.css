@@ -1,0 +1,22 @@
+/* V15 — small positioning and layout refinements based on V14. */
+
+/* Home Experience: move only the thinner text 70px right from its V14 position. */
+@media (min-width: 1200px) {
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5 {
+    transform: translateX(-30px) !important;
+  }
+
+  /* Reserve enough document height for the absolute Apps artwork so the
+     footer always comes after the complete final section. */
+  .home-page .page-root {
+    min-height: calc(4051px + (100vw / 1.5384615384615385) + 1px) !important;
+  }
+}
+
+/* Navigation glass rectangle: black at 20% opacity, retaining the blur. */
+.site-navigation::before {
+  background: rgba(0, 0, 0, 0.20) !important;
+  backdrop-filter: blur(18px) saturate(1.15) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.15) !important;
+  border-bottom-color: rgba(255, 255, 255, 0.10) !important;
+}

@@ -1,0 +1,24 @@
+/* V25 — mobile-only refinement of the 2020 and 2022 year cards. */
+/* Desktop/tablet layouts are intentionally untouched. */
+@media (max-width: 700px) {
+  /* Move only the 2020 and 2022 year labels lower inside their cards.
+     The existing "That means since:" and descriptive text stay in place,
+     leaving the same visual breathing room as the 2019 card. */
+  .home-page .framer-AiqMO .framer-1spijoi .framer-m6joi0,
+  .home-page .framer-AiqMO .framer-n8er7k .framer-1tes9gl {
+    top: 24px !important;
+  }
+}
+
+/* V26 — mobile Apps section component positioning. Desktop/tablet remain untouched. */
+@media (max-width: 700px) {
+  /* Move the actual Apps artwork component 80px upward. */
+  .home-page .framer-AiqMO.framer-v-10bbm8 .framer-14mrtv {
+    top: 5170px !important;
+  }
+
+  /* Position the actual bold app-name list component 40px below the lighter intro text. */
+  .home-page .framer-AiqMO.framer-v-10bbm8 .framer-166ulg7 {
+    top: -164px !important;
+  }
+}

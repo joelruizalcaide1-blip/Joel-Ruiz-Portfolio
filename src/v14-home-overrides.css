@@ -1,0 +1,58 @@
+/* V14 — based on the supplied Home Main Content export.
+   Home page only. Phrygian / DJ / Video positioning is left untouched. */
+
+@media (min-width: 1200px) {
+  /*
+   * Home canvas: clip the generated Framer overflow so the page fits the
+   * viewport cleanly instead of exposing the unused area to the right.
+   */
+  .home-page,
+  .home-page .page-root,
+  .home-page .framer-AiqMO {
+    max-width: 100vw !important;
+    overflow-x: clip !important;
+  }
+
+  /* Experience — move only the thinner secondary paragraph 100px left.
+     The heavier paragraph stays exactly where it is. */
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-1g5y0f5 {
+    transform: translateX(-100px) !important;
+  }
+
+  /*
+   * Experience cards: intentionally no card-group transform.
+   * The supplied Home Main Content export is the source of truth for the
+   * cards and their internal content, so their contents remain inside the
+   * cards without inheriting the older V13 card offset.
+   */
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-13d098t,
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-1spijoi,
+  .home-page .framer-AiqMO .framer-1nasno9 .framer-n8er7k {
+    transform: none !important;
+  }
+
+  /*
+   * Other Experience — shrink only the three YouTube link visuals to 75%.
+   * Transform origin stays on the left so their position is not changed.
+   */
+  .home-page .framer-AiqMO .framer-54ow72 .framer-b14m59 {
+    transform: scale(0.75) !important;
+    transform-origin: left center !important;
+  }
+
+  /*
+   * Apps / final section — move its generated layers upward by exactly 240px.
+   * No horizontal positioning is changed.
+   */
+  .home-page .framer-AiqMO .framer-14mrtv {
+    top: 4051px !important; /* 4291px - 240px */
+  }
+
+  .home-page .framer-AiqMO .framer-166ulg7 {
+    top: -102px !important; /* 138px - 240px */
+  }
+
+  .home-page .framer-AiqMO .framer-19lx4uh {
+    top: -204px !important; /* 36px - 240px */
+  }
+}

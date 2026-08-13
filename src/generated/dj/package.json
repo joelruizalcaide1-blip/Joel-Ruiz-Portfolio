@@ -1,0 +1,30 @@
+{
+  "name": "DJ Page Body",
+  "version": "1.0.0",
+  "description": "Exported Framer components: DjPageBody",
+  "type": "module",
+  "main": "DjPageBody.js",
+  "types": "DjPageBody.d.ts",
+  "exports": {
+    ".": {
+      "import": "./DjPageBody.js",
+      "types": "./DjPageBody.d.ts"
+    },
+    "./DjPageBody": {
+      "import": "./DjPageBody.js",
+      "types": "./DjPageBody.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "keywords": [
+    "framer",
+    "react",
+    "components",
+    "exported"
+  ],
+  "license": "MIT"
+}

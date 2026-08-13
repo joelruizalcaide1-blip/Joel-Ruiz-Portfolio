@@ -1,0 +1,54 @@
+{
+  "name": "Tag",
+  "version": "1.0.0",
+  "description": "Exported Framer components: Tag, Textreveal, SmoothscrollProd, SmoothscrollProd2, Audio, Audio2, Audio3",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "types": "./index.d.ts"
+    },
+    "./Tag": {
+      "import": "./Tag.js",
+      "types": "./Tag.d.ts"
+    },
+    "./Textreveal": {
+      "import": "./Textreveal.js",
+      "types": "./Textreveal.d.ts"
+    },
+    "./SmoothscrollProd": {
+      "import": "./SmoothscrollProd.js",
+      "types": "./SmoothscrollProd.d.ts"
+    },
+    "./SmoothscrollProd2": {
+      "import": "./SmoothscrollProd2.js",
+      "types": "./SmoothscrollProd2.d.ts"
+    },
+    "./Audio": {
+      "import": "./Audio.js",
+      "types": "./Audio.d.ts"
+    },
+    "./Audio2": {
+      "import": "./Audio2.js",
+      "types": "./Audio2.d.ts"
+    },
+    "./Audio3": {
+      "import": "./Audio3.js",
+      "types": "./Audio3.d.ts"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "framer-motion": ">=10.0.0"
+  },
+  "keywords": [
+    "framer",
+    "react",
+    "components",
+    "exported"
+  ],
+  "license": "MIT"
+}

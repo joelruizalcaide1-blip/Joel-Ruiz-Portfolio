@@ -1,0 +1,8 @@
+V17 — mobile-only refinements for 440x956.
+
+- No desktop rules were changed.
+- Home hero image fills the 800px hero and is cropped/zoomed to the phone viewport.
+- Three-card groups stack vertically while preserving 305px x 404px card dimensions.
+- Horizontal overflow is cropped across the site on mobile.
+- Generated fixed-width home text containers are constrained to the viewport and allowed to wrap.
+- Mobile-only inter-page media/text overflow protection added for DJ/Video/Phrygian.

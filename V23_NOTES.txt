@@ -1,0 +1,11 @@
+V23 — mobile-only refinements
+
+- 2020 and 2022 year cards now have one descriptive textbox each: the top
+  textbox displays the former bottom textbox text, and the redundant bottom
+  textbox is hidden.
+- 2019 card is unchanged.
+- First Livestreamer YouTube button: only the text was centered horizontally
+  and vertically; the button frame itself was not changed.
+- Removed the large blank gap before the Apps section by moving the Apps visual
+  group upward on mobile.
+- Desktop/tablet styles were not changed.

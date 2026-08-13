@@ -1,0 +1,45 @@
+
+/* V10 — precise Home-only corrections
+   The three standalone pages are not targeted by these selectors. */
+
+/* EXPERIENCE — the actual Framer text wrapper used by the Experience section. */
+@media (min-width: 1200px) {
+  .site-page .framer-AiqMO .framer-1nasno9 .framer-1h45pfd {
+    position: relative !important;
+    left: -150px !important;
+  }
+}
+
+/* OTHER EXPERIENCES — center the actual text/card block. */
+.site-page .framer-AiqMO .framer-54ow72 .framer-1n6lg7c {
+  align-self: center !important;
+  justify-self: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* The three YouTube link buttons (Alicante Orchestra, Christmas 1, Christmas 2). */
+.site-page .framer-AiqMO .framer-54ow72 .framer-b14m59 {
+  transform: scale(0.75) !important;
+  transform-origin: center center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* APPS — this is the actual background image layer in the exported HomeMain. */
+@media (min-width: 768px) {
+  .site-page .framer-AiqMO .framer-14mrtv {
+    top: 4102px !important; /* ~5 cm upward from 4291px */
+  }
+
+  /* Both text boxes sitting over the apps image. */
+  .site-page .framer-AiqMO .framer-166ulg7 {
+    top: -240px !important; /* 138px - ~378px */
+  }
+
+  .site-page .framer-AiqMO .framer-19lx4uh {
+    top: -342px !important; /* 36px - ~378px */
+  }
+}
+
+/* Keep the three small pages completely untouched by these Home selectors. */

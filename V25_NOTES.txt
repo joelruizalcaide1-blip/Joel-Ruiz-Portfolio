@@ -1,0 +1,13 @@
+V25 — Mobile-only year-card refinement
+
+Based directly on the uploaded V24 project.
+Only the 2020 and 2022 cards were changed on mobile:
+- Moved the 2020 year label 24px lower.
+- Moved the 2022 year label 24px lower.
+- Left the 2019 card unchanged.
+- Left all desktop/tablet styling unchanged.
+- Left all other mobile sections unchanged.
+
+Run:
+  npm install
+  npm run dev
